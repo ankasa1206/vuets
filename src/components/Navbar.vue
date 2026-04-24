@@ -78,33 +78,11 @@ const menus = [
 
         <button
           @click="isMenuOpen = !isMenuOpen"
-          class="lg:hidden p-2 text-slate-600 bg-slate-100 rounded-xl"
+          class="lg:hidden p-2 text-slate-600 bg-slate-100 rounded-xl h-10 w-10"
         >
-          <svg
-            v-if="!isMenuOpen"
-            width="24"
-            height="24"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2.5"
-          >
-            <line x1="4" x2="20" y1="12" />
-            <line x1="4" x2="20" y1="6" />
-            <line x1="4" x2="20" y1="18" />
-          </svg>
-          <svg
-            v-else
-            width="24"
-            height="24"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2.5"
-          >
-            <line x1="18" x2="6" y1="6" />
-            <line x1="6" x2="18" y1="18" />
-          </svg>
+          <img v-if="isMenuOpen" src="/kali.svg" class="" />
+
+          <img v-else src="/togle.svg" alt="togle" />
         </button>
       </div>
     </div>
