@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Creator: CorelDRAW 2021.5 -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="7.91666in" height="4.375in" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 7916.66 4375"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:xodm="http://www.corel.com/coreldraw/odm/2003">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .fil0 {fill:none}
+    .fil4 {fill:url(#id0)}
+    .fil5 {fill:url(#id1)}
+    .fil1 {fill:url(#id2)}
+    .fil2 {fill:url(#id3)}
+    .fil3 {fill:url(#id4)}
+   ]]>
+  </style>
+  <linearGradient id="id0" gradientUnits="userSpaceOnUse" x1="3453.66" y1="-470.54" x2="2925.83" y2="4057.29">
+   <stop offset="0" style="stop-opacity:1; stop-color:#1B42BF"/>
+   <stop offset="1" style="stop-opacity:1; stop-color:#FEFEFE"/>
+  </linearGradient>
+  <linearGradient id="id1" gradientUnits="userSpaceOnUse" x1="1719.37" y1="4807.29" x2="1716.93" y2="921.87">
+   <stop offset="0" style="stop-opacity:1; stop-color:#1B42BF"/>
+   <stop offset="1" style="stop-opacity:1; stop-color:#5DB7A4"/>
+  </linearGradient>
+  <linearGradient id="id2" gradientUnits="userSpaceOnUse" xlink:href="#id0" x1="5018.55" y1="453.13" x2="3856.95" y2="5953.13">
+  </linearGradient>
+  <linearGradient id="id3" gradientUnits="userSpaceOnUse" xlink:href="#id0" x1="3663.35" y1="4651.04" x2="4308.69" y2="838.54">
+  </linearGradient>
+  <linearGradient id="id4" gradientUnits="userSpaceOnUse" xlink:href="#id0" x1="3294.59" y1="3526.04" x2="3893.83" y2="-234.37">
+  </linearGradient>
+ </defs>
+ <g id="Layer_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <g id="_1591886159120">
+   <rect class="fil0" x="-0" width="7916.67" height="4375"/>
+   <path class="fil1" d="M4105.94 0c-1696.37,2557.29 1170.74,1744.79 0,4375l-321.26 0c1266.13,-2031.25 -1388.94,-2093.75 321.26,-4375z"/>
+   <path class="fil2" d="M3608.08 877.74c-513.88,1464.49 1255.99,1765.6 176.6,3497.26l-308.67 0c1124.65,-1926.44 -483.85,-1968.5 132.07,-3497.26z"/>
+   <path class="fil3" d="M3732.5 0l373.44 0c-1709.05,2442.71 677.53,2135.42 -629.93,4375 1307.46,-2239.58 -1264.65,-2031.25 256.49,-4375z"/>
+   <path class="fil4" d="M3492.81 0l239.69 0c-1521.14,2343.75 1050.96,2135.42 -256.49,4375 1307.46,-2239.58 -1504.34,-2031.25 16.8,-4375z"/>
+   <path class="fil5" d="M-10.42 0l3503.22 0c-1521.14,2343.75 1290.66,2135.42 -16.8,4375l-3486.43 0 0 -4375z"/>
+  </g>
+ </g>
+</svg>

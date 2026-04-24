@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Creator: CorelDRAW 2021.5 -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="3.74999in" height="4.99999in" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 3749.99 4999.99"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:xodm="http://www.corel.com/coreldraw/odm/2003">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .fil8 {fill:none}
+    .fil5 {fill:url(#id5)}
+    .fil1 {fill:url(#id6)}
+    .fil0 {fill:url(#id7)}
+    .fil2 {fill:url(#id8)}
+    .fil7 {fill:url(#id9)}
+    .fil6 {fill:url(#id10)}
+    .fil4 {fill:url(#id11)}
+    .fil3 {fill:url(#id12)}
+   ]]>
+  </style>
+   <clipPath id="id0">
+    <path d="M3750 4968.74l-3750 0 0 -4937.5 3750 0 0 4937.5z"/>
+   </clipPath>
+      <mask id="id1">
+  <linearGradient id="id2" gradientUnits="userSpaceOnUse" x1="3526.04" y1="3057.29" x2="2973.95" y2="4213.54">
+   <stop offset="0" style="stop-opacity:1; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </linearGradient>
+       <rect style="fill:url(#id2)" x="2725.54" y="207.41" width="1148.25" height="3788.25"/>
+      </mask>
+      <mask id="id3">
+  <linearGradient id="id4" gradientUnits="userSpaceOnUse" x1="287.94" y1="3057.29" x2="840.03" y2="4213.54">
+   <stop offset="0" style="stop-opacity:1; stop-color:white"/>
+   <stop offset="1" style="stop-opacity:0; stop-color:white"/>
+  </linearGradient>
+       <rect style="fill:url(#id4)" x="-59.81" y="207.41" width="1148.26" height="3788.24"/>
+      </mask>
+  <linearGradient id="id5" gradientUnits="userSpaceOnUse" x1="-201.02" y1="-67.79" x2="1170.07" y2="3123.62">
+   <stop offset="0" style="stop-opacity:1; stop-color:#1B42BF"/>
+   <stop offset="1" style="stop-opacity:1; stop-color:#FEFEFE"/>
+  </linearGradient>
+  <linearGradient id="id6" gradientUnits="userSpaceOnUse" xlink:href="#id5" x1="4015" y1="-67.79" x2="2643.91" y2="3123.62">
+  </linearGradient>
+  <linearGradient id="id7" gradientUnits="userSpaceOnUse" xlink:href="#id5" x1="2062.75" y1="2581.03" x2="3865.4" y2="-2070.12">
+  </linearGradient>
+  <linearGradient id="id8" gradientUnits="userSpaceOnUse" xlink:href="#id5" x1="3949.92" y1="973.29" x2="2909.5" y2="4179.16">
+  </linearGradient>
+  <linearGradient id="id9" gradientUnits="userSpaceOnUse" xlink:href="#id5" x1="775.16" y1="5726.25" x2="-286.85" y2="1840.38">
+  </linearGradient>
+  <linearGradient id="id10" gradientUnits="userSpaceOnUse" xlink:href="#id5" x1="-135.93" y1="973.29" x2="904.49" y2="4179.16">
+  </linearGradient>
+  <linearGradient id="id11" gradientUnits="userSpaceOnUse" xlink:href="#id5" x1="1751.24" y1="2581.03" x2="-51.41" y2="-2070.12">
+  </linearGradient>
+  <linearGradient id="id12" gradientUnits="userSpaceOnUse" xlink:href="#id5" x1="3038.83" y1="5726.25" x2="4100.83" y2="1840.38">
+  </linearGradient>
+ </defs>
+ <g id="Layer_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <g>
+  </g>
+  <g style="clip-path:url(#id0)">
+   <g id="_1687102910240">
+    <g>
+     <path class="fil0" d="M2909.04 3099.57c1987.04,-2004.27 -950.84,-1683.72 524.17,-3823.09l318.28 43.64c-1497.76,1603.02 1125.21,2018.29 -842.45,3779.45z"/>
+     <path class="fil1" d="M3323.94 3245.54c684.58,-1209.94 -788.3,-1785.21 488.55,-3151.8l61.3 113.66c-1345.03,1530.65 243.52,1785.9 -549.85,3038.14z"/>
+     <path class="fil2" style="mask:url(#id1)" d="M3095.52 3995.65l-369.98 -50.73c1985.86,-1902.41 -415.41,-1958.06 1148.25,-3737.52 -1563.66,1779.46 1009.57,1946.79 -778.28,3788.25z"/>
+     <path class="fil3" d="M3054.71 5309.28l-237.47 -32.56c1787.85,-1841.45 -785.38,-2008.79 778.28,-3788.24 -1563.66,1779.46 1247.03,1979.35 -540.81,3820.8z"/>
+    </g>
+    <g>
+     <path class="fil4" d="M904.94 3099.57c-1987.03,-2004.26 950.85,-1683.71 -524.17,-3823.09l-318.28 43.64c1497.76,1603.02 -1125.22,2018.29 842.44,3779.45z"/>
+     <path class="fil5" d="M490.04 3245.54c-684.58,-1209.94 788.3,-1785.21 -488.55,-3151.8l-61.3 113.66c1345.03,1530.65 -243.52,1785.9 549.85,3038.14z"/>
+     <path class="fil6" style="mask:url(#id3)" d="M718.47 3995.65l369.97 -50.72c-1985.87,-1902.41 415.41,-1958.06 -1148.26,-3737.52 1563.66,1779.46 -1009.56,1946.79 778.28,3788.24z"/>
+     <path class="fil7" d="M759.27 5309.28l237.47 -32.56c-1787.84,-1841.45 785.38,-2008.79 -778.28,-3788.24 1563.66,1779.46 -1247.04,1979.35 540.81,3820.8z"/>
+    </g>
+   </g>
+  </g>
+  <polygon class="fil8" points="3750,4968.74 -0,4968.74 -0,31.24 3750,31.24 "/>
+ </g>
+</svg>
