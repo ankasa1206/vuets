@@ -183,7 +183,9 @@ const handleLogin = async () => {
 
           <div class="relative flex items-center py-6">
             <div class="flex-grow border-t border-gray-200"></div>
-            <span class="mx-4 text-gray-400 italic text-xs uppercase tracking-widest">R</span>
+            <span class="mx-4 text-gray-400 italic text-sm hover:text-red-600 tracking-widest">
+              <a href="https://ankasa.cloud/">Hubungi pengembang</a></span
+            >
             <div class="flex-grow border-t border-gray-200"></div>
           </div>
         </form>
